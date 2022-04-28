@@ -26,6 +26,7 @@ MUORIUNPO
 ```
 ### Commenti nel codice
 Per inserire un commento basterà fare 
+```
 HEYDIO
   HO UN PADRE E SI CHIAMA PIO COME DIO   NOCOMMENT questo è un bellissimo commento non eseguito!
 MUORIUNPO
@@ -59,3 +60,4 @@ HEYDIO
   PREGA A VOCE Il nome che hai inserito è: PER IL SIGNORE   TIRA UN PO GIU PADRE CHE NON ESISTE
 MAMUORI
 ```
+### IF, ELSE e ELSEIF
